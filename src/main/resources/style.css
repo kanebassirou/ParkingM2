@@ -1,0 +1,55 @@
+.root-pane {
+    -fx-background-color: #2f3542;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.header-box {
+    -fx-background-color: #1e272e;
+    -fx-border-color: #57606f;
+    -fx-border-width: 0 0 3 0;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 10, 0, 0, 3);
+}
+
+#spots-label {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2ed573;
+}
+
+.section-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #dfe4ea;
+    -fx-padding: 0 0 5 0;
+}
+
+.list-view {
+    -fx-background-color: #1e272e;
+    -fx-control-inner-background: #1e272e;
+    -fx-control-inner-background-alt: #2f3542;
+    -fx-border-color: #57606f;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 2px;
+}
+
+.list-cell {
+    -fx-font-size: 14px;
+    -fx-text-fill: #ced6e0;
+    -fx-padding: 8px;
+}
+
+.list-cell:empty {
+    -fx-background-color: transparent;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: #57606f;
+    -fx-text-fill: #ffffff;
+    -fx-cursor: hand;
+}
+
+.list-cell:filled:selected:focused, .list-cell:filled:selected {
+    -fx-background-color: #3742fa;
+    -fx-text-fill: #ffffff;
+}
